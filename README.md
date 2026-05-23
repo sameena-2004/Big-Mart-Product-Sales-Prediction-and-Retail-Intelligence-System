@@ -135,5 +135,9 @@ Use deep learning models
 
 👩‍💻 Author
 Pathan Sameena
-
 RetailAI – AI-Powered Retail Analytics and Sales Prediction System
+
+Project Images:
+Login Page:
+<img width="2863" height="1593" alt="Screenshot 2026-05-23 120251" src="https://github.com/user-attachments/assets/3f1e4053-6eca-4e22-9e18-3e7824bb5bd1" />
+
