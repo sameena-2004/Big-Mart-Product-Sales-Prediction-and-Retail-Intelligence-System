@@ -1,3 +1,5 @@
+<img width="2879" height="1522" alt="Screenshot 2026-05-23 120509" src="https://github.com/user-attachments/assets/d5beba87-121b-4dd8-89c6-89c26db297bb" />
+<img width="2862" height="1468" alt="Screenshot 2026-05-23 120536" src="https://github.com/user-attachments/assets/f1af5456-fb40-4f05-b541-114f62d88a6d" />
 RetailAI – AI-Powered Retail Analytics and Sales Prediction System
 
  Project Overview
@@ -151,6 +153,12 @@ Products Catalog:
 Sales Recommendation:
 <img width="2875" height="1518" alt="Screenshot 2026-05-23 120603" src="https://github.com/user-attachments/assets/9d3c1eaa-37c8-4a50-a6bc-164d250a22de" />
 Demand Forecasting:
+<img width="2873" height="1533" alt="Screenshot 2026-05-23 120407" src="https://github.com/user-attachments/assets/de349309-3070-4164-8e05-0410eb2838e8" />
+<img width="2869" height="1514" alt="Screenshot 2026-05-23 120431" src="https://github.com/user-attachments/assets/bc743db4-0678-4a14-b24e-eab6fd5166c3" />
+<img width="2862" height="1468" alt="Screenshot 2026-05-23 120536" src="https://github.com/user-attachments/assets/3339b0af-87bf-42a6-ae1f-ed682828ef1d" />
+<img width="2879" height="1522" alt="Screenshot 2026-05-23 120509" src="https://github.com/user-attachments/assets/725726c1-b5fb-4301-a68a-93063bc2630c" />
+<img width="2869" height="1514" alt="Screenshot 2026-05-23 120431" src="https://github.com/user-attachments/assets/c5fe05ca-ef1d-4055-abc3-9f946af91edd" />
+<img width="2873" height="1533" alt="Screenshot 2026-05-23 120407" src="https://github.com/user-attachments/assets/af4ae3bc-011b-4da3-af62-8b0364a70358" />
 
 
 
