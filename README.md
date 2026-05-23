@@ -1,11 +1,10 @@
-Big Mart Product Sales Prediction Using Machine Learning
+RetailAI – AI-Powered Retail Analytics and Sales Prediction System
 
-📌 Project Overview
+ Project Overview
 
-This project predicts product sales in Big Mart stores using Machine Learning.
-It analyzes product and store information from a dataset and predicts the expected sales of products.
+RetailAI is an AI-powered retail analytics and inventory management system developed using Flask and Machine Learning. The system helps retailers manage inventory, monitor stock levels, analyze product performance, and predict future sales trends efficiently.
 
-A Flask-based web application is used to interact with the machine learning model, allowing users to add products, view analytics, and predict sales.
+The application also integrates an AI chatbot using the Groq API to provide intelligent assistance and business insights.
 
 🎯 Objective
 
@@ -32,7 +31,7 @@ SQLite Database
 Pandas & NumPy
 
 📂 Project Structure
-bigmart_Final_Yr_Proj
+RetailAI – AI-Powered Retail Analytics and Sales Prediction System
 │
 ├── app.py                  # Main Flask application
 ├── train_model.py          # Machine learning model training
@@ -136,5 +135,5 @@ Use deep learning models
 
 👩‍💻 Author
 Pathan Sameena
-Final Year Project
-Big Mart Product Sales Prediction Using Machine Learning
+
+RetailAI – AI-Powered Retail Analytics and Sales Prediction System
