@@ -141,11 +141,16 @@ Project Images:
 Login Page:
 <img width="2863" height="1593" alt="Screenshot 2026-05-23 120251" src="https://github.com/user-attachments/assets/3f1e4053-6eca-4e22-9e18-3e7824bb5bd1" />
 Registration Page:
+<img width="2871" height="1592" alt="Screenshot 2026-05-23 120305" src="https://github.com/user-attachments/assets/cdcd34a3-dd2b-4bb2-a4d8-4d4ac963f75b" />
+Dashboard:
 <img width="2872" height="1516" alt="Screenshot 2026-05-23 120821" src="https://github.com/user-attachments/assets/75cea3d7-e0ea-4ef0-ba12-ff2b75864f58" />
+Products Catalog:
 <img width="616" height="1296" alt="Screenshot 2026-05-23 120738" src="https://github.com/user-attachments/assets/f8952931-cef1-47d3-8251-2199030dd604" />
 <img width="2833" height="1526" alt="Screenshot 2026-05-23 120724" src="https://github.com/user-attachments/assets/20e26380-fdb7-4037-83c0-7a9faaaea7c3" />
+Sales Recommendation:
 <img width="2875" height="1518" alt="Screenshot 2026-05-23 120603" src="https://github.com/user-attachments/assets/9d3c1eaa-37c8-4a50-a6bc-164d250a22de" />
+Demand Forecasting:
 <img width="2879" height="1537" alt="Screenshot 2026-05-23 120349" src="https://github.com/user-attachments/assets/c08d471b-0f9b-4794-aaef-03a5d6334f07" />
-<img width="2871" height="1592" alt="Screenshot 2026-05-23 120305" src="https://github.com/user-attachments/assets/cdcd34a3-dd2b-4bb2-a4d8-4d4ac963f75b" />
+
 
 
