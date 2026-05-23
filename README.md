@@ -1,5 +1,4 @@
-<img width="2879" height="1522" alt="Screenshot 2026-05-23 120509" src="https://github.com/user-attachments/assets/d5beba87-121b-4dd8-89c6-89c26db297bb" />
-<img width="2862" height="1468" alt="Screenshot 2026-05-23 120536" src="https://github.com/user-attachments/assets/f1af5456-fb40-4f05-b541-114f62d88a6d" />
+
 RetailAI – AI-Powered Retail Analytics and Sales Prediction System
 
  Project Overview
