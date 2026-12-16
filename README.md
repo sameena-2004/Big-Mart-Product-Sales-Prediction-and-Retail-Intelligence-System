@@ -1,164 +1,210 @@
+# RetailAI – AI-Powered Retail Analytics and Sales Prediction System
 
-RetailAI – AI-Powered Retail Analytics and Sales Prediction System
+## 📌 Project Overview
 
- Project Overview
+RetailAI is an AI-powered retail analytics and inventory management system developed using Flask and Machine Learning.
 
-RetailAI is an AI-powered retail analytics and inventory management system developed using Flask and Machine Learning. The system helps retailers manage inventory, monitor stock levels, analyze product performance, and predict future sales trends efficiently.
+The system helps retailers manage inventory, monitor stock levels, analyze product performance, and predict future sales trends efficiently.
 
 The application also integrates an AI chatbot using the Groq API to provide intelligent assistance and business insights.
 
-🎯 Objective
+## 🎯 Objective
 
 The main objective of this project is to build a system that can:
 
-Predict future product sales
+- Predict future product sales.
+- Help store managers analyze product performance.
+- Provide insights using data analytics and forecasting.
+- Support inventory management and decision-making.
 
-Help store managers analyze product performance
+## 🛠 Technologies Used
 
-Provide insights using data analytics and forecasting
+- Python
+- Flask (Web Framework)
+- Machine Learning (Scikit-learn)
+- HTML, CSS and JavaScript
+- SQLite Database
+- Pandas and NumPy
+- Joblib
+- Chart.js
+- Groq API (AI Chatbot)
+- Git and GitHub
 
-🛠 Technologies Used
+## 🚀 Features
 
-Python
+- **User Authentication:** User registration and login.
+- **Product Management:** Add, update, and manage product details.
+- **Machine Learning Sales Prediction:** Predict expected product sales.
+- **Sales Forecasting:** Estimate future sales trends.
+- **Analytics Dashboard:** Visualize product and sales-related information.
+- **AI Chatbot:** Get assistance through an AI-powered chatbot integrated with the Groq API.
+- **Inventory Management:** Monitor stock levels and product information.
 
-Machine Learning (Scikit-learn)
+## 📂 Project Structure
 
-Flask (Web Framework)
-
-HTML / CSS
-
-SQLite Database
-
-Pandas & NumPy
-
-📂 Project Structure
-RetailAI – AI-Powered Retail Analytics and Sales Prediction System
+```text
+Big-Mart-Product-Sales-Prediction-and-Retail-Intelligence-System/
 │
-├── app.py                  # Main Flask application
-├── train_model.py          # Machine learning model training
-├── createdb.py             # Database creation
-├── productsdb.py           # Product database operations
-├── usersdb.py              # User database operations
+├── app.py
+├── train_model.py
+├── createdb.py
+├── insert_products.py
+├── productsdb.py
+├── usersdb.py
+├── updates_productsdb.py
+├── new.py
+├── requirements.txt
+├── .gitignore
+├── README.md
 │
 ├── dataset/
-│   └── train.csv           # Dataset used for training
+│   └── Train.csv
 │
 ├── model/
-│   └── sales_model.pkl     # Trained machine learning model
+│   └── sales_model.pkl
 │
 ├── database/
 │   ├── products.db
 │   └── users.db
 │
-├── templates/              # Frontend HTML pages
-│   ├── login.html
-│   ├── register.html
-│   ├── dashboard.html
-│   ├── products.html
-│   ├── add_product.html
-│   ├── edit_product.html
-│   ├── prediction.html
-│   ├── forecast.html
-│   ├── analytics.html
-│   └── chatbot.html
-│
-└── insert_products.py
-⚙️ How the Project Works
+└── templates/
+    ├── login.html
+    ├── register.html
+    ├── dashboard.html
+    ├── products.html
+    ├── add_product.html
+    ├── edit_product.html
+    ├── prediction.html
+    ├── forecast.html
+    ├── analytics.html
+    └── chatbot.html
+```
 
-The dataset is used to train a machine learning model.
+## ⚙️ How the Project Works
 
-The trained model is saved as sales_model.pkl.
+1. The dataset is used to train a machine learning model.
+2. The trained model is saved using Joblib.
+3. The Flask application loads the trained model.
+4. Users interact with the system through the web interface.
+5. Product details are used to generate sales predictions.
+6. The analytics dashboard presents relevant information through visualizations.
+7. The AI chatbot uses the Groq API to generate responses to user queries.
 
-The Flask application loads this model.
+## ▶️ How to Run the Project Locally
 
-Users interact with the system through the web interface.
+### 1. Clone the repository
 
-When product details are entered, the system predicts the expected sales.
+```bash
+git clone https://github.com/sameena-2004/Big-Mart-Product-Sales-Prediction-and-Retail-Intelligence-System.git
+```
 
-🚀 Features
+### 2. Navigate to the project folder
 
-User Login and Registration
+```bash
+cd Big-Mart-Product-Sales-Prediction-and-Retail-Intelligence-System
+```
 
-Product Management System
+### 3. Install dependencies
 
-Machine Learning Sales Prediction
+```bash
+pip install -r requirements.txt
+```
 
-Sales Forecasting
+### 4. Configure the Groq API key
 
-Analytics Dashboard
+Create a file named `.env` in the root directory (the same folder as `app.py`).
 
-AI Chatbot Support
+Add your Groq API key:
 
-▶️ How to Run the Project
+```env
+GROQ_API_KEY=your_actual_groq_api_key
+```
 
-Clone the repository
+Replace `your_actual_groq_api_key` with your own API key.
 
-git clone https://github.com/sameena-2004/Big-Mart-Product-Sales-Prediction-Using-Machine-Learning
+**Important:** Never upload your `.env` file or expose your actual API key on GitHub.
 
-Install required libraries
+### 5. Run the application
 
-pip install flask pandas numpy scikit-learn
-
-Run the application
-
+```bash
 python app.py
+```
 
-Open browser and go to
+### 6. Open the application
 
-http://localhost:5000
-📊 Dataset
+Open your browser and visit:
 
-The dataset used in this project contains product and store information such as:
+```text
+http://127.0.0.1:5000
+```
 
-Product type
+## 📊 Dataset
 
-Store details
+The project uses the Big Mart sales dataset, which contains product and outlet-related information, including:
 
-Product weight
+- Product type
+- Product weight
+- Product visibility
+- Outlet details
+- Outlet type
+- Item sales
 
-Visibility
+The dataset is used for machine learning-based sales prediction.
 
-Outlet type
+## 📸 Project Screenshots
 
-Sales
+### 1. Login Page
 
-This data is used to train the machine learning model.
+![Login Page](https://github.com/user-attachments/assets/3f1e4053-6eca-4e22-9e18-3e7824bb5bd1)
 
-📌 Future Improvements
+### 2. Registration Page
 
-Improve prediction accuracy
+![Registration Page](https://github.com/user-attachments/assets/cdcd34a3-dd2b-4bb2-a4d8-4d4ac963f75b)
 
-Deploy the application online
+### 3. Dashboard
 
-Add more advanced analytics
+![Dashboard](https://github.com/user-attachments/assets/75cea3d7-e0ea-4ef0-ba12-ff2b75864f58)
 
-Use deep learning models
+![Dashboard Overview](https://github.com/user-attachments/assets/c08d471b-0f9b-4794-aaef-03a5d6334f07)
 
-👩‍💻 Author
-Pathan Sameena
-RetailAI – AI-Powered Retail Analytics and Sales Prediction System
+### 4. Products Catalog
 
-Project Images:
-Login Page:
-<img width="2863" height="1593" alt="Screenshot 2026-05-23 120251" src="https://github.com/user-attachments/assets/3f1e4053-6eca-4e22-9e18-3e7824bb5bd1" />
-Registration Page:
-<img width="2871" height="1592" alt="Screenshot 2026-05-23 120305" src="https://github.com/user-attachments/assets/cdcd34a3-dd2b-4bb2-a4d8-4d4ac963f75b" />
-Dashboard:
-<img width="2872" height="1516" alt="Screenshot 2026-05-23 120821" src="https://github.com/user-attachments/assets/75cea3d7-e0ea-4ef0-ba12-ff2b75864f58" />
-<img width="2879" height="1537" alt="Screenshot 2026-05-23 120349" src="https://github.com/user-attachments/assets/c08d471b-0f9b-4794-aaef-03a5d6334f07" />
-Products Catalog:
-<img width="2873" height="1533" alt="Screenshot 2026-05-23 120407" src="https://github.com/user-attachments/assets/de349309-3070-4164-8e05-0410eb2838e8" />
-<img width="2869" height="1514" alt="Screenshot 2026-05-23 120431" src="https://github.com/user-attachments/assets/bc743db4-0678-4a14-b24e-eab6fd5166c3" />
-Sales Analytics:
-<img width="616" height="1296" alt="Screenshot 2026-05-23 120738" src="https://github.com/user-attachments/assets/f8952931-cef1-47d3-8251-2199030dd604" />
-<img width="2833" height="1526" alt="Screenshot 2026-05-23 120724" src="https://github.com/user-attachments/assets/20e26380-fdb7-4037-83c0-7a9faaaea7c3" />
-AI Assistant:
-<img width="2875" height="1518" alt="Screenshot 2026-05-23 120603" src="https://github.com/user-attachments/assets/9d3c1eaa-37c8-4a50-a6bc-164d250a22de" />
-Demand Forecasting:
-<img width="2862" height="1468" alt="Screenshot 2026-05-23 120536" src="https://github.com/user-attachments/assets/3339b0af-87bf-42a6-ae1f-ed682828ef1d" />
-Sales Recommendation:
-<img width="2879" height="1522" alt="Screenshot 2026-05-23 120509" src="https://github.com/user-attachments/assets/725726c1-b5fb-4301-a68a-93063bc2630c" />
+![Products Catalog](https://github.com/user-attachments/assets/de349309-3070-4164-8e05-0410eb2838e8)
 
+![Product Management](https://github.com/user-attachments/assets/bc743db4-0678-4a14-b24e-eab6fd5166c3)
 
+### 5. Sales Analytics
 
+![Sales Analytics](https://github.com/user-attachments/assets/f8952931-cef1-47d3-8251-2199030dd604)
 
+![Analytics Dashboard](https://github.com/user-attachments/assets/20e26380-fdb7-4037-83c7-0a9faaaea7c3)
+
+### 6. AI Assistant
+
+![AI Assistant](https://github.com/user-attachments/assets/9d3c1eaa-37c8-4a50-a6bc-164d250a22de)
+
+### 7. Demand Forecasting
+
+![Demand Forecasting](https://github.com/user-attachments/assets/3339b0af-87bf-42a6-ae1f-ed682828ef1d)
+
+### 8. Sales Recommendation
+
+![Sales Recommendation](https://github.com/user-attachments/assets/725726c1-b5fb-4301-a68a-93063bc2630c)
+
+## 🔮 Future Improvements
+
+- Improve machine learning prediction accuracy.
+- Deploy the application online.
+- Introduce more advanced analytics.
+- Enhance forecasting capabilities.
+- Add additional AI-powered features.
+
+## 👩‍💻 Author
+
+**Pathan Sameena**
+
+B.Tech – Computer Science and Engineering (Data Science)
+
+GitHub: [sameena-2004](https://github.com/sameena-2004)
+
+LinkedIn: [Pathan Sameena](https://linkedin.com/in/pathan-sameena-664971272)
