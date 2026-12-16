@@ -6,3 +6,4 @@ joblib
 groq
 gunicorn
 python-dotenv
+requests
