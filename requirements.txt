@@ -1,6 +1,8 @@
-flask
+Flask
 pandas
 numpy
 scikit-learn
 joblib
 groq
+gunicorn
+python-dotenv
